@@ -1,0 +1,15 @@
+package com.fpscounter
+
+import com.facebook.react.bridge.ReactApplicationContext
+
+class RNPerfModule(reactContext: ReactApplicationContext) :
+  NativeRNPerfSpec(reactContext) {
+
+  override fun multiply(a: Double, b: Double): Double {
+    return a * b
+  }
+
+  companion object {
+    const val NAME = NativeRNPerfSpec.NAME
+  }
+}
