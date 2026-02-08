@@ -1,5 +1,9 @@
-import RNPerf from './NativeRNPerf';
+// FPS Overlay Component
+export { FPSOverlay } from './FPSOverlay';
 
-export function multiply(a: number, b: number): number {
-  return RNPerf.multiply(a, b);
-}
+// FPS Hook
+export { useFPS, startMonitoring, stopMonitoring } from './useFPS';
+export type { FPSData } from './useFPS';
+
+// Low-level JS FPS tracker
+export { subscribeToJsFps } from './jsFpsTracker';

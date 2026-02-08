@@ -1,13 +1,17 @@
 {
-  "name": "fpscounter",
-  "version": "0.1.0",
-  "description": "Display Real-Time FPS in React Native Apps",
+  "name": "@vyshnav18/react-native-fps-counter",
+  "version": "2.0.1",
+  "description": "High-performance FPS counter for React Native with native UI thread and JS thread tracking. Uses Turbo Modules for maximum performance.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
+  "react-native": "src/index.tsx",
+  "source": "src/index.tsx",
   "exports": {
     ".": {
       "source": "./src/index.tsx",
       "types": "./lib/typescript/src/index.d.ts",
+      "import": "./lib/module/index.js",
+      "require": "./lib/module/index.js",
       "default": "./lib/module/index.js"
     },
     "./package.json": "./package.json"
@@ -17,7 +21,6 @@
     "lib",
     "android",
     "ios",
-    "cpp",
     "*.podspec",
     "react-native.config.js",
     "!ios/build",
@@ -35,6 +38,7 @@
     "example": "yarn workspace fpscounter-example",
     "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
     "prepare": "bob build",
+    "prepublishOnly": "yarn prepare",
     "typecheck": "tsc",
     "lint": "eslint \"**/*.{js,ts,tsx}\"",
     "test": "jest",
@@ -42,19 +46,28 @@
   },
   "keywords": [
     "react-native",
+    "fps",
+    "performance",
+    "counter",
+    "frames-per-second",
+    "debugging",
+    "profiling",
+    "turbo-module",
+    "jsi",
+    "ui-thread",
     "ios",
     "android"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vaishnav-197/fpscounter.git"
+    "url": "git+https://github.com/vaishnav-197/FPS-Counter.git"
   },
-  "author": "vaishnav-197 <vaishnavea18@gmail.com> (https://github.com/vaishnav-197)",
+  "author": "vyshnav18 <vaishnavea18@gmail.com> (https://github.com/vaishnav-197)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/vaishnav-197/fpscounter/issues"
+    "url": "https://github.com/vaishnav-197/FPS-Counter/issues"
   },
-  "homepage": "https://github.com/vaishnav-197/fpscounter#readme",
+  "homepage": "https://github.com/vaishnav-197/FPS-Counter#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
